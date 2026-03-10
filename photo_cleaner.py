@@ -25,6 +25,7 @@ class PhotoCleaner:
     """AI 智能照片清理器"""
     
     SUPPORTED_FORMATS = {'.jpg', '.jpeg', '.png', '.gif', '.bmp', '.webp'}
+    VERSION = "1.1.0"  # 版本号
     
     def __init__(self, threshold: float = 0.9, threads: int = 4):
         """
@@ -340,7 +341,7 @@ def main():
     cleaner = PhotoCleaner(threshold=args.threshold, threads=args.threads)
     
     # 扫描目录
-    print(f"🚀 启动 AI 智能照片清理工具")
+    print(f"🚀 启动 AI 智能照片清理工具 v{PhotoCleaner.VERSION}")
     print(f"📂 扫描目录: {args.path}")
     print(f"🔧 相似度阈值: {args.threshold}")
     print(f"⚙️  线程数: {args.threads}\n")
